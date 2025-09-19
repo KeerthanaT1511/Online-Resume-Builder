@@ -1,0 +1,96 @@
+body {
+    background: #f7f7f7;
+}
+
+.builder {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.form-panel {
+    width: 300px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.resume-area {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+
+.resume-template {
+    display: flex;
+    width: 900px;
+    min-height: 600px;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.left-col {
+    width: 30%;
+    background: #0d3559;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.left-col img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.left-col h4 {
+    font-size: 18px;
+    margin-top: 20px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+}
+
+.left-col p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.right-col {
+    flex: 1;
+    padding: 30px;
+}
+
+.right-col h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.right-col h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+.section h4 {
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 2px solid #0d3559;
+    margin-bottom: 10px;
+    padding-bottom: 3px;
+}
+
+.section p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 5px;
+}

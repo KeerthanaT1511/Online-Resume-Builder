@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Builder - Template 3</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+        }
+
+        .builder {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .form-panel {
+            width: 300px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .resume-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .resume {
+            
+    width: 1123px;   /* landscape A4 width */
+    min-height: 794px; /* landscape A4 height */
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+
+
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: #b79a95;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-top-left-radius: 6px;
+            border-bottom-left-radius: 6px;
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        .sidebar h2 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .sidebar h4 {
+            margin: 5px 0 15px;
+            font-size: 14px;
+            font-weight: normal;
+        }
+
+        .sidebar .section {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .sidebar .section h3 {
+            font-size: 14px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .sidebar p {
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        /* Main */
+        .main {
+            padding: 25px;
+        }
+
+        .main .section {
+            margin-bottom: 20px;
+        }
+
+        .main .section h3 {
+            font-size: 16px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #b79a95;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .main p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="builder">
+        <!-- Form Panel -->
+        <div class="form-panel">
+            <h5>Enter Details</h5>
+            <input id="nameInput" class="form-control mb-2" placeholder="Full Name">
+            <input id="role" class="form-control mb-2" placeholder="Job Role">
+            <textarea id="summary" class="form-control mb-2" rows="3" placeholder="Profile / About Me"></textarea>
+            <input id="phone" class="form-control mb-2" placeholder="Phone">
+            <input id="email" class="form-control mb-2" placeholder="Email">
+            <input id="address" class="form-control mb-2" placeholder="Address">
+            <textarea id="education" class="form-control mb-2" rows="3" placeholder="Education"></textarea>
+            <textarea id="languages" class="form-control mb-2" rows="2" placeholder="Languages"></textarea>
+            <textarea id="skills" class="form-control mb-2" rows="2" placeholder="Computer Skills"></textarea>
+            <textarea id="volunteer" class="form-control mb-2" rows="3" placeholder="Volunteer Experience"></textarea>
+            <input type="file" id="photoInput" class="form-control mb-3">
+            <button id="downloadBtn" class="btn btn-success w-100">Download PDF</button>
+        </div>
+
+        <!-- Resume Preview -->
+        <div class="resume-container">
+            <div class="resume" id="resume">
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <img id="rPhoto" src="https://via.placeholder.com/120" alt="Photo">
+                    <h2 id="rName">Your Name</h2>
+                    <h4 id="rRole">Your Role</h4>
+                    <div class="section">
+                        <h3>Profile</h3>
+                        <p id="rSummary">Write your profile here...</p>
+                    </div>
+                    <div class="section">
+                        <h3>Contact Me</h3>
+                        <p id="rPhone">Phone</p>
+                        <p id="rEmail">Email</p>
+                        <p id="rAddress">Address</p>
+                    </div>
+                </div>
+                <!-- Main -->
+                <div class="main">
+                    <div class="section">
+                        <h3>Education</h3>
+                        <p id="rEducation">Your education details...</p>
+                    </div>
+                    <div class="section">
+                        <h3>Language</h3>
+                        <p id="rLanguages">Your languages...</p>
+                    </div>
+                    <div class="section">
+                        <h3>Computer Skills</h3>
+                        <p id="rSkills">Your computer skills...</p>
+                    </div>
+                    <div class="section">
+                        <h3>Volunteer Experience</h3>
+                        <p id="rVolunteer">Your volunteer experience...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+        function updateResume() {
+            rName.innerText = nameInput.value;
+            rRole.innerText = role.value;
+            rSummary.innerText = summary.value;
+            rPhone.innerText = phone.value;
+            rEmail.innerText = email.value;
+            rAddress.innerText = address.value;
+            rEducation.innerText = education.value;
+            rLanguages.innerText = languages.value;
+            rSkills.innerText = skills.value;
+            rVolunteer.innerText = volunteer.value;
+        }
+
+        document.querySelectorAll(".form-control").forEach(el => {
+            el.addEventListener("input", updateResume);
+        });
+
+        photoInput.addEventListener("change", e => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = ev => rPhoto.src = ev.target.result;
+                reader.readAsDataURL(file);
+            }
+        });
+
+        downloadBtn.addEventListener("click", () => {
+      const opt = {
+        margin: 0.5,
+        filename: "resume-template3.pdf",
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'a4', orientation: 'landscape' }
+      };
+
+      html2pdf().set(opt).from(resume).save();
+    });
+
+        updateResume();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Builder - Template 4</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+        }
+
+        .builder {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .form-panel {
+            width: 300px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .resume-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .resume {
+  width: 1123px;       /* A4 Landscape width */
+  min-height: 794px;   /* A4 Landscape height */
+  background: white;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+        /* Sidebar */
+        .sidebar {
+            background: #f4f4f4;
+            padding: 20px;
+            text-align: center;
+            border-top-left-radius: 6px;
+            border-bottom-left-radius: 6px;
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        .sidebar h2 {
+            font-size: 22px;
+            margin: 0;
+        }
+
+        .sidebar h4 {
+            font-size: 14px;
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .sidebar .section {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .sidebar .section h3 {
+            background: #000;
+            color: white;
+            padding: 5px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar p,
+        .sidebar li {
+            font-size: 13px;
+            margin: 3px 0;
+        }
+
+        .sidebar ul {
+            padding-left: 18px;
+        }
+
+        /* Main */
+        .main {
+            padding: 25px;
+        }
+
+        .main h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .main h2 {
+            margin: 5px 0 20px;
+            font-size: 16px;
+            font-weight: normal;
+            color: #444;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section h3 {
+            font-size: 16px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .experience-item {
+            margin-bottom: 15px;
+        }
+
+        .experience-year {
+            font-weight: bold;
+            float: left;
+            width: 60px;
+        }
+
+        .experience-details {
+            margin-left: 70px;
+        }
+
+        .experience-details strong {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="builder">
+        <!-- Form Panel -->
+        <div class="form-panel">
+            <h5>Enter Details</h5>
+            <input id="nameInput" class="form-control mb-2" placeholder="Full Name">
+            <input id="role" class="form-control mb-2" placeholder="Job Role">
+            <input id="phone" class="form-control mb-2" placeholder="Phone">
+            <input id="email" class="form-control mb-2" placeholder="Email">
+            <input id="address" class="form-control mb-2" placeholder="Address">
+            <textarea id="education" class="form-control mb-2" rows="3" placeholder="Education"></textarea>
+            <textarea id="skills" class="form-control mb-2" rows="3" placeholder="Skills"></textarea>
+            <textarea id="languages" class="form-control mb-2" rows="2" placeholder="Languages"></textarea>
+            <textarea id="experience" class="form-control mb-2" rows="5"
+                placeholder="Professional Experience"></textarea>
+            <textarea id="references" class="form-control mb-2" rows="3" placeholder="References"></textarea>
+            <input type="file" id="photoInput" class="form-control mb-3">
+            <button id="downloadBtn" class="btn btn-success w-100">Download PDF</button>
+        </div>
+
+        <!-- Resume Preview -->
+        <div class="resume-container">
+            <div class="resume" id="resume">
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <img id="rPhoto" src="https://via.placeholder.com/120" alt="Photo">
+                    <h2 id="rName">Your Name</h2>
+                    <h4 id="rRole">Your Role</h4>
+
+                    <div class="section">
+                        <h3>Contact</h3>
+                        <p id="rPhone">Phone</p>
+                        <p id="rEmail">Email</p>
+                        <p id="rAddress">Address</p>
+                    </div>
+
+                    <div class="section">
+                        <h3>Education</h3>
+                        <p id="rEducation">Your education details...</p>
+                    </div>
+
+                    <div class="section">
+                        <h3>Skills</h3>
+                        <p id="rSkills">Your skills...</p>
+                    </div>
+
+                    <div class="section">
+                        <h3>Language</h3>
+                        <p id="rLanguages">Your languages...</p>
+                    </div>
+                </div>
+
+                <!-- Main -->
+                <div class="main">
+                    <h1 id="rNameMain">Your Name</h1>
+                    <h2 id="rRoleMain">Your Role</h2>
+
+                    <div class="section">
+                        <h3>Professional Experience</h3>
+                        <div id="rExperience">
+                            <div class="experience-item">
+                                <div class="experience-year">2020</div>
+                                <div class="experience-details">
+                                    <strong>Inside Sales Representative</strong>
+                                    <p>Sample description of role and achievements...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h3>References</h3>
+                        <p id="rReferences">Your references...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+        function updateResume() {
+            rName.innerText = nameInput.value;
+            rRole.innerText = role.value;
+            rNameMain.innerText = nameInput.value;
+            rRoleMain.innerText = role.value;
+            rPhone.innerText = phone.value;
+            rEmail.innerText = email.value;
+            rAddress.innerText = address.value;
+            rEducation.innerText = education.value;
+            rSkills.innerText = skills.value;
+            rLanguages.innerText = languages.value;
+            rExperience.innerHTML = experience.value.replace(/\n/g, "<br>");
+            rReferences.innerText = references.value;
+        }
+
+        document.querySelectorAll(".form-control").forEach(el => {
+            el.addEventListener("input", updateResume);
+        });
+
+        photoInput.addEventListener("change", e => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = ev => rPhoto.src = ev.target.result;
+                reader.readAsDataURL(file);
+            }
+        });
+        downloadBtn.addEventListener("click", () => {
+  const element = document.getElementById("resume");
+  const opt = {
+    margin: 0,
+    filename: "resume-template4.pdf",
+    image: { type: 'jpeg', quality: 1 },
+    html2canvas: { scale: 2 },
+    jsPDF: { unit: 'px', format: [1123, 794], orientation: 'landscape' }
+  };
+
+  html2pdf().set(opt).from(element).save();
+});
+
+        updateResume();
+    </script>
+</body>
+
+</html>

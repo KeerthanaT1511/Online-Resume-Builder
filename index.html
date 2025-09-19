@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VTS Resume Builder</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Playwrite+HU:wght@100..400&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Volkhov&display=swap" rel="stylesheet">
+        
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-body-light" style="color: #000">
+      <div class="container-fluid gap-5">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <img src="Images/logo.png" width="48" alt="">
+          <span style="font-size:30px;color:rgb(49,175,175)">VTS</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Resume</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="template4.html">Creative Template</a></li>
+                <li><a class="dropdown-item" href="template2.html">Simple Template</a></li>
+                <li><a class="dropdown-item" href="template1.html">Traditional Template</a></li>
+                <li><a class="dropdown-item" href="template3.html">Modern Template</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Cover Letter</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Cover Letter Builder</a></li>
+                <li><a class="dropdown-item" href="#">Cover Letter Template</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+          </ul>
+    
+          
+          <ul class="navbar-nav mb-2 mb-lg-0 gap-3">
+            <li class="nav-item"><a class="nav-link" href="#">Sign In</a></li>
+            <li class="nav-item">
+              <a class="btn btn-primary" href="#">Get Started</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+   <section id="" class="home d-flex mb-0 m-5 p-5">
+    <div id="left" class="left" data-aos="fade-left">
+        <h1 style="font-size: 70px;">VTS <span style="color:blueviolet">Resume Builder</span> <br>helps you get hired at top companies</h1>
+        <div class="d-flex btn m-0 p-0">
+            <a href="template1.html" class="btn btn-primary me-3">Build Your Resume</a>
+            <a class="btn btn-warning">Get Your Resume Score</a>
+        </div><br>
+        <strong>Excellent <span class="star" data-value="1">&#9733 &#9733 &#9733 &#9733 &#9733</span> 4,860 Reviews</strong><br><br>
+        <h2 class="pt-3">Pick a resume template and build your resume in minutes!</h2>
+    </div>
+
+    <div id="right" class="right" data-aos="fade-up">
+        <img class="active" src="https://enhancv.com/_next/static/images/resume3-fdd7e3eafb8f16ef8e0aa6f5ef523dca.webp" alt="image" width="550px">
+        <img src="https://enhancv.com/_next/static/images/resume4-eb8e2bacc73eb143b714ffec42b44926.webp" alt="image" width="550px">
+        <img src="Images/resume1.webp" alt="image" width="550px"></div>
+   </section>
+   <div class="pick-resume text-center mb-3" style="font-size: x-large;">Pick a Resume Template</div>
+   <div id="resumeCarousel" class="carousel slide" data-bs-ride="carousel">
+  
+    
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#resumeCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#resumeCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#resumeCarousel" data-bs-slide-to="2"></button>
+    </div>
+  
+    
+    <div class="carousel-inner mb-5">
+  
+      
+      <div class="carousel-item active">
+        <div class="d-flex justify-content-center gap-4">
+          <a href="choose.html?template=template1.html" target="_blank">
+            <img src="Images/template1.webp" onclick="choosePath('template1.html')" class="d-block template-card" alt="Template 1">
+          </a>
+          <a href="choose.html?template=template2.html" target="_blank">
+            <img src="Images/template2.webp" class="d-block template-card" alt="Template 2">
+          </a>
+          <a href="choose.html?template=template3.html" target="_blank">
+            <img src="Images/template3.png" class="d-block template-card" alt="Template 3">
+          </a>
+          <a href="choose.html?template=template4.html" target="_blank">
+            <img src="Images/template4.png" class="d-block template-card" alt="Template 4">
+          </a>
+        </div>
+      </div>
+  
+      
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center gap-4">
+          <a href="choose.html?template=template5.html" target="_blank">
+            <img src="Images/template5.png" class="d-block template-card" alt="Template 5">
+          </a>
+          <a href="template6.html" target="_blank">
+            <img src="Images/template6.png" class="d-block template-card" alt="Template 6">
+          </a>
+          <a href="template7.html" target="_blank">
+            <img src="Images/template7.png" class="d-block template-card" alt="Template 7">
+          </a>
+          <a href="template8.html" target="_blank">
+            <img src="Images/template8.png" class="d-block template-card" alt="Template 8">
+          </a>
+        </div>
+      </div>
+  
+    </div>
+  
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#resumeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#resumeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  
+          
+   
+          <section class="testimonial-section text-dark">
+            <div>
+              <h2 class="fw-bold mb-5 text-center">Trusted by Executives & Senior Professionals</h2>
+          
+              <div class="row g-4 justify-content-center">
+          
+                
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                  <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="mb-1"><small>1 hour ago</small></p>
+                    <p>Great experience with AIX</p>
+                    <h6>— Michael</h6>
+                    <a href="#" class="read-more">Read More</a>
+                  </div>
+                </div>
+          
+                
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                  <div class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p class="fw-bold">4.5 Rating</p>
+                    <p>4,862 happy customers shared their experience.</p>
+                    <a href="#" class="read-more">Read Reviews</a>
+                  </div>
+                </div>
+          
+                
+                <div class="col-md-4 col-sm-6"data-aos="fade-up">
+                   <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="mb-1"><small>3 days ago</small></p>
+                    <p>Enhancv made creating my CV simple and professional. I loved the clean templates...</p>
+                    <h6>— User</h6>
+                    <a href="#" class="read-more">Read More</a>
+                  </div>
+                </div>
+          
+                
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                  <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="mb-1"><small>19 hours ago</small></p>
+                    <p>Great tool for creating and managing top-notch professional CVs.</p>
+                    <h6>— User</h6>
+                    <a href="#" class="read-more">Read More</a>
+                  </div>
+                </div>
+          
+                
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                  <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="mb-1"><small>2 days ago</small></p>
+                    <p>Enhancv is easy to use and very user-friendly. It’s fast and offers a wide range of designs...</p>
+                    <h6>— Tom Steenbakkers</h6>
+                    <a href="#" class="read-more">Read More</a>
+                  </div>
+                </div>
+          
+                
+                <div class="col-md-4 col-sm-6" data-aos="fade-up">
+                  <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="mb-1"><small>4 days ago</small></p>
+                    <p>Enhancv made resume building simple, professional, fast, and effective.</p>
+                    <h6>— Ansal</h6>
+                    <a href="#" class="read-more">Read More</a>
+                  </div>
+                </div>
+          
+              </div>
+            </div>
+          </section>
+
+
+          <section class="hero-section mt-5">
+            <div>
+              <div class="row align-items-center g-5">
+          
+                
+                <div class="col-md-5 d-flex justify-content-center">
+                  <div class="testimonial-card" data-aos="fade-right">
+                    <img src="Images/logo.png" alt="User">
+                    <p>
+                      “VTS Executive has changed my life: One week & four interviews later, 
+                      I will be making 150% more doing the job I chose.”
+                    </p>
+                    <h6>JENICA</h6>
+                    <span>SOLUTIONS ENGINEER</span>
+                    <hr>
+                   
+                  </div>
+                </div>
+          
+                
+                <div class="col-md-7">
+                  <div class="hero-content" data-aos="fade-up">
+                    <h2>Your resume is an extension of yourself – make one that’s truly you</h2>
+                    <button class="btn btn-success">Build Your Resume</button>
+                    <div class="mt-3">
+                      <span class="stars">★★★★★</span>
+                      <span class="ms-2">Excellent 4,862 Reviews</span>
+                    </div>
+                  </div>
+                </div>
+          
+              </div>
+            </div>
+          </section>
+  <section class="errors d-flex m-5 p-5">
+    <div class="grammar-eroors" data-aos="fade-right">
+        <h1>Check your resume for grammatical and punctuation errors</h1>
+        <p>A built-in content checker tool helping you stay on top of grammar errors and clichés</p>
+        <p><i class="fa fa-check-circle" aria-hidden="true"></i>Wording and readability analysis</p>
+        <p><i class="fa fa-check-circle" aria-hidden="true"></i>Eliminate typos and grammatical errors</p>
+        <p><i class="fa fa-check-circle" aria-hidden="true"></i>Content suggestions based on your job and experience</p>
+        <img class="p-5" src="data:image/webp;base64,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" width="600px">
+    </div>
+    <div class="image p-0 m-0" data-aos="fade-left">
+      <img src="https://cdn.enhancv.com/images/1920/i/L19uZXh0L3N0YXRpYy9pbWFnZXMvZmVhdHVyZS1vbmUtZWFiNzc3M2ZkYzNjNjljYWM1YWUzNGQyYWFkZGZmMzQud2VicA~~.webp" width="650px" alt="image">
+    </div>
+  </section>     
+  
+  
+  
+<footer class="footer bg-light text-dark pt-5 pb-3">
+  <div class="container-fluid px-5">
+    <div class="row">
+
+      
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Get started</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Create Resume</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Pricing</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Terms of Service</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Privacy Policy</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Cookie Preferences</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Resume</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Resume Examples</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Resume Templates</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Resume Builder</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Resume Formats</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">AI Resume Review</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Resume Skills</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">How to Write a Resume</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Cover Letter</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Cover Letter Builder</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Cover Letter Examples</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Cover Letter Templates</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Cover Letter Formats</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">How to Write a Cover Letter</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Resources</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Blog</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Resume Guides</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Cover Letter Guides</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Job Interview Guides</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Career Resources</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">About us</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Company</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Careers</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Reviews</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Contact us</h6>
+        <ul class="list-unstyled">
+          <li><a href="mailto:support@yourdomain.com" class="text-dark text-decoration-none">support@yourdomain.com</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Help</a></li>
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="row border-top pt-3 mt-4">
+      <div class="col-md-6">
+        <h6 class="fw-bold">Languages</h6>
+        <p>English (UK) | French (FR) | German (DE) | Spanish (ES)</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <div class="d-flex align-items-center justify-content-md-end">
+          <span class="me-2 stars" style="color:#00b67a;">★★★★★</span>
+          <span>4,863 Reviews</span>
+        </div>
+        <a href="#" class="text-decoration-none small">Read More Reviews</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button id="backToTop" title="Go to top">
+  <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+      class="bi bi-arrow-up-circle-fill" viewBox="0 0 16 16">
+      <path
+          d="M16 8A8 8 0 1 0 0 8a8 8 0 0 0 16 0m-7.5 3.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z" />
+  </svg>
+</button>
+
+
+
+
+
+    <script src="JS/script.js"></script>   
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+</body>
+
+</html>

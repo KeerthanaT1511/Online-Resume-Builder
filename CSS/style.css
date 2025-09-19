@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Playwrite+HU:wght@100..400&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Volkhov&display=swap');
+
+* {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.star {
+  color: gold;
+}
+
+#right {
+  position: relative;
+  width: 550px;
+  height: 700px;
+
+  overflow: hidden;
+}
+
+#right img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 550px;
+  height: auto;
+  display: none;
+  opacity: 0;
+  transform: rotateY(90deg);
+
+  transition: all 0.8s ease-in-out;
+}
+
+#right img.active {
+  display: block;
+  opacity: 1;
+  transform: rotateY(0deg);
+
+}
+
+.template-card {
+  width: 300px;  /* control size */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.template-card:hover {
+  transform: scale(1.05);
+}
+.carousel-contro-prev{
+  border: 2ps solid black;
+  border-radius: 50%;
+  background-color: #00b67a;
+}
+
+.testimonial-section {
+  padding: 60px 40px;
+  width: 100%;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+}
+
+.container-fluid {
+  width: 100%;
+}
+
+.testimonial-card {
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  min-height: 180px;
+}
+
+.stars {
+  color: #00b67a;
+  font-size: 1.2rem;
+}
+
+.testimonial-card h6 {
+  font-size: 14px;
+  color: #666;
+  margin-top: 15px;
+}
+
+.read-more {
+  color: #5a2dbe;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* Section background */
+.hero-section {
+  background: linear-gradient(135deg, #4fd1a1 0%, #2bb7a1 100%);
+  padding: 80px 20px;
+  color: #fff;
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: #fff;
+  color: #333;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  max-width: 350px;
+  margin: auto;
+  position: relative;
+  text-align: center;
+}
+
+.testimonial-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  position: absolute;
+  top: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.testimonial-card p {
+  margin-top: 50px;
+  font-size: 15px;
+  font-style: italic;
+}
+
+.testimonial-card h6 {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.testimonial-card span {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Right content */
+.hero-content {
+  background: #1f2f2c;
+  border-radius: 15px;
+  padding: 40px;
+  color: #fff;
+}
+
+.hero-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.hero-content .btn {
+  margin-top: 20px;
+}
+
+.stars {
+  color: #00b67a;
+  font-size: 1.1rem;
+}
+
+.fa-check-circle {
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer h6 {
+  margin-bottom: 12px;
+}
+#backToTop {
+  color:#ff6600;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 9999;
+  background: none;   /* remove white circle */
+  border: none;
+  outline: none;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s;
+  padding: 0;        /* no padding */
+}
+
+#backToTop svg {
+  width: 45px;
+  height: 45px;
+  fill: #ff6600;      /* arrow color */
+  transition: fill 0.3s ease;
+}
+
+#backToTop.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+#backToTop:hover svg {
+  fill: #e65c00;      /* darker orange on hover */
+}
+#resume {
+  width: 794px;   /* A4 width in px at 96dpi */
+  min-height: 1123px; /* A4 height in px */
+  margin: auto;
+  background: white;
+  padding: 20px;
+}
